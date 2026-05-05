@@ -1,0 +1,46 @@
+# ── Virtual Environment ──
+venv/
+Virtual/
+env/
+.env/
+ENV/
+
+# ── Environment Variables ──
+.env
+.env.local
+.env.production
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── FastAPI / Uvicorn ──
+*.log
+uvicorn.log
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ──
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ── Resume (don't expose publicly if private) ──
+# static/resume/
+
+# ── Uploads / User Data ──
+static/uploads/
+media/
